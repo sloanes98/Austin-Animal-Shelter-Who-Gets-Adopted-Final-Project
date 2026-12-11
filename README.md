@@ -1,4 +1,5 @@
-# Austin-Animal-Shelter-Who-Gets-Adopted-Final-Project
+# Who Gets Adopted? 
+
 Exploring animal adoption disparities and predictive model fairness using historical Austin Animal Center data.
 
 **Course:** I 310D – Introduction to Human-Centered Data Science
@@ -10,6 +11,11 @@ This project analyzes the relationship between animal characteristics (cats and 
 
 ## Data Set
 City of Austin. (2025). Austin Animal Center Outcomes (10/01/2013 to 05/05/2025) [Data set]. City of Austin Open Data Portal. https://data.austintexas.gov/d/9t4d-g238
+
+## Repository Contents
+
+- `01_data_cleaning.ipynb`: Data cleaning, preprocessing, and saving.
+- `02_model_and_charts.ipynb`: Exploratory data analysis, predictive modeling, model performance evaluation, visualizations, and fairness analysis.
 
 ## Methodology
 - Data loading and cleaning
