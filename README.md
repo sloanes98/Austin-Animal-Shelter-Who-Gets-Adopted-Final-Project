@@ -31,3 +31,12 @@ City of Austin. (2025). Austin Animal Center Outcomes (10/01/2013 to 05/05/2025)
 - NumPy
 - Matplotlib
 - Scikit-learn
+
+# Instructions for Reproducing the Analysis
+1. Download both Jupyter notebooks (01_data_cleaning.ipynb & 02_model_and_charts.ipynb)
+2. Download the original Austin Animal Center Outcomes dataset from the City of Austin Open Data Portal (linked above)
+3. Open 01_data_cleaning.ipynb  in Google Colab and upload the original dataset to the notebook's environment
+4. Execute all code cells (run all button) to clean and preprocess the original dataset
+5. Download the resulting cleaned dataset (aac_dogs_cats_clean.csv)
+6. Open 02_model_and_charts.ipynb in Google Colab, upload the cleaned dataset into the notebook’s environment, and execute all code cells (run all button) to reproduce the visualizations, logistic regression model, and fairness evaluation
+
